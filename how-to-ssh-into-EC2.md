@@ -1,7 +1,7 @@
 1. pem key. can be found [here](https://www.dropbox.com/s/t9160dzstyc6ubi/happinning.pem)
 
 2. use command
-> ssh -i happinning.pem ubuntu@ec2-54-255-58-213.ap-southeast-1.compute.amazonaws.com
+> ssh -i happinning.pem ubuntu@ec2-54-179-16-196.ap-southeast-1.compute.amazonaws.com
 
 * you might want to .pem file public by 
 
