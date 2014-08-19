@@ -1,5 +1,5 @@
 Starting a service
-> forever start /home/ubuntu/happinning/happinning/app.js
+> forever start -a /home/ubuntu/happinning/happinning/app.js
 
 Stopping a service
 > forever stop /home/ubuntu/happinning/happinning/app.js
