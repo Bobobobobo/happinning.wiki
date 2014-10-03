@@ -9,3 +9,15 @@ Checking services ran by Forever
 
 List the log files ran by Forever's services
 > forever logs
+
+Starting Mongo service
+> sudo service mongod start
+
+Stopping mongo service
+> sudo service mongod stop
+
+Restart Mongo service
+> sudo service mongod restart
+
+Rebooting Happenning server
+> sudo reboot
