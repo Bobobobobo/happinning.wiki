@@ -32,6 +32,14 @@ http://54.179.16.196:3000/login
 ("password", md5(mPassword));
 ("username", mUsername);
 
+LOGIN FB (POST) 
+http://54.179.16.196:3000/login
+
+("email", email);
+("password", Utils.md5(fbId));
+("username", username); // username is not firstName or lastName but "name"
+("fbId", fbId);
+
 ADDPIN (POST)
 http://54.179.16.196:3000/addPin
 
@@ -46,6 +54,15 @@ hMap.put("video", mVideoFile)
 
 GETPINS (maxdistance unit is meter)
 http://54.179.16.196:3000/getPins?latitude=13.7324541&longitude=100.5309073&maxdistance=100000&userId=543e72b9e7bc519606823385
+
+GETPINS USER (uid is userId from posted)
+http://54.179.16.196:3000/getPins?uid=5416a1ecf219201e7945383b&userId=5487df8f2d5bd36d5aa13a19&page=1&refresh=false
+
+GETPINS SUBLOCALITY
+http://54.179.16.196:3000/getPins?sublocality=หมู่บ้านอมรพันธุ์&userId=5487df8f2d5bd36d5aa13a19&page=1&refresh=false
+
+GETPINS LOCALITY
+http://54.179.16.196:3000/getPins?locality=Lat Phrao Thailand&userId=5487df8f2d5bd36d5aa13a19&page=1&refresh=false
 
 GETLOCATION (get location in database, query from user has been posted around you)
 http://54.179.16.196:3000/getLocation?latitude=13.7324541&longitude=100.5309073 
