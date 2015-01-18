@@ -1,4 +1,4 @@
-1. pem key. can be found [here](https://www.dropbox.com/s/t9160dzstyc6ubi/happinning.pem)
+1. pem key. can be found [removed: asked me for it]
 
 2. use command
 > ssh -i happinning.pem ubuntu@ec2-54-179-16-196.ap-southeast-1.compute.amazonaws.com
